@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+    @keyframes shake{
+        0%, 100%{
+            transform: rotate(-5deg)
+        }
+        50%{
+            transform: rotate(10deg)
+        }
+    }
+    --animate-shake : shake 2s ease-in-out infinite;
+    
+}
